@@ -85,7 +85,7 @@ public class Course {
             }
         }
 
-        return number;
+        return number + 1;
     }
 
 }
